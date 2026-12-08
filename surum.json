@@ -1,0 +1,110 @@
+{
+  "v": 2,
+  "surum": 1796733385,
+  "tarih": "2026-12-08",
+  "not": "İlk yayın: yan derinlik, oluklar, kole, kontaklar ve ark dizilimi artık videodan ve diş anatomisinden geliyor.",
+  "taban": "3ec60407c1e6b3ce",
+  "dosyalar": [
+    {
+      "ad": "app.bin",
+      "boyut": 2013370,
+      "ozet": "e3c1156c0c526c9733913a69ae504a4b1e4823a61cea15c4162f50780a218341"
+    },
+    {
+      "ad": "gate/__init__.py",
+      "boyut": 784,
+      "ozet": "c786ebf512597cb8efab9f4ee3ed4713514004086bb33aec22fd505cf120a1ea"
+    },
+    {
+      "ad": "gate/entry.py",
+      "boyut": 6246,
+      "ozet": "3159169bac43c63788f877c8a30105c12b1fe9583c1055da7f0d51245f2314ff"
+    },
+    {
+      "ad": "gate/licence.py",
+      "boyut": 7707,
+      "ozet": "148f4dd79251ae51ea3aff1312131b1f05cc986bed6e83ab9749b38a8104ad20"
+    },
+    {
+      "ad": "gate/loader.py",
+      "boyut": 1449,
+      "ozet": "b21ee5898c259363f80962b4fd561d2bf6ea2c328e1ea8fb8a7d7dd536d9b2ed"
+    },
+    {
+      "ad": "gate/screen.py",
+      "boyut": 10096,
+      "ozet": "c76f334132ca0c5c7ed350ab80da08a138d73f883205b1bc8edca86fc5916d67"
+    },
+    {
+      "ad": "gate/service.py",
+      "boyut": 10727,
+      "ozet": "d718e958dcac7740ecfeda17a47f3df973db5d07f97c96ed5f9dab3eeecc7603"
+    },
+    {
+      "ad": "gate/session.py",
+      "boyut": 12012,
+      "ozet": "4210ca2c402c8b44b82b3f27e3bd2d24feda0e6b8e27e8554039bf79ea541811"
+    },
+    {
+      "ad": "gate/texts.py",
+      "boyut": 3241,
+      "ozet": "6b8b2ad3c1435cd4581d679574dfa3d8b05db27406c246fbdc2463d2681d9a2a"
+    },
+    {
+      "ad": "gate/update.py",
+      "boyut": 18406,
+      "ozet": "b13a8f3302eaf54e306054c5ab34f1b8e7eee5ca085fdcd967ff6f4835dbe483"
+    },
+    {
+      "ad": "gate/vault.py",
+      "boyut": 2684,
+      "ozet": "2780b9c41cd3f9e9d01b2a567f28e5a8d528952127bb32105a79d3d6a9917eb7"
+    },
+    {
+      "ad": "gate/virtual.py",
+      "boyut": 3108,
+      "ozet": "cae97d38c37fd9cf26b6f8d2ebf3d5e75becc9fdd304a50873b879ef147e4428"
+    },
+    {
+      "ad": "kilavuz/ac.jpg",
+      "boyut": 39218,
+      "ozet": "4d1d0743bd6040fab2e3401d4dbb0ce0c992bb7bbcd4156dd0892a06830e3867"
+    },
+    {
+      "ad": "kilavuz/isaretle.jpg",
+      "boyut": 125094,
+      "ozet": "95578a0c0306d129eabc037994f824d577e8511e5b37bc727e8c4ad4510dc93b"
+    },
+    {
+      "ad": "kilavuz/karsilastir.jpg",
+      "boyut": 110444,
+      "ozet": "60092d64b6745695e1738aeb8246d29ec16057775c18776e60bc2a3e45f37eb0"
+    },
+    {
+      "ad": "kilavuz/sonuc.jpg",
+      "boyut": 78902,
+      "ozet": "e188937dbadf61de4ae597c5021c3b2d828a00e9a6276ad745e7cbb4255b5f25"
+    },
+    {
+      "ad": "kilavuz/sulkus.jpg",
+      "boyut": 134326,
+      "ozet": "2ca737eef59cae8907c40fd6b8faad4159a0be5e09440240f7a2d5bea23c9951"
+    },
+    {
+      "ad": "kilavuz/video.jpg",
+      "boyut": 133122,
+      "ozet": "1c2f60734b7db29c9f4a1f52e69192e90108c926d8b3d91e089b2b2a51fc9342"
+    },
+    {
+      "ad": "kilavuz.html",
+      "boyut": 11111,
+      "ozet": "0345483ee72a55ae3c36b374d33a78f3391d3c3e9997ed063555621a6a780e38"
+    },
+    {
+      "ad": "simge.ico",
+      "boyut": 32789,
+      "ozet": "ac57c78a9152565f650f1c264daa2ea283279d08bf4da1b500944362c9af7508"
+    }
+  ],
+  "imza": "AHM+hzG8aMsoPAooBv1EBcvpS6u1HQ/zVVw/q77ScbjEtcu98zCe31UCyHcrzWCvHOBT3iGhg8Fk4KQHTZIFCw=="
+}
