@@ -1,14 +1,14 @@
 {
   "v": 2,
-  "surum": 1796733385,
-  "tarih": "2026-12-08",
-  "not": "İlk yayın: yan derinlik, oluklar, kole, kontaklar ve ark dizilimi artık videodan ve diş anatomisinden geliyor.",
+  "surum": 1796769675,
+  "tarih": "2026-12-09",
+  "not": "Sonuç klasöründe hazır exocad kütüphanesi de oluşur (exocad ve Expression P1 Exo kurulu bilgisayarda). Boyunlu STL'nin ucu düzeltildi.",
   "taban": "3ec60407c1e6b3ce",
   "dosyalar": [
     {
       "ad": "app.bin",
-      "boyut": 2013370,
-      "ozet": "e3c1156c0c526c9733913a69ae504a4b1e4823a61cea15c4162f50780a218341"
+      "boyut": 2037356,
+      "ozet": "4ab6b813d40f1940700fb9ac038534d63eae0211a30992f063cc7483a5ff73dd"
     },
     {
       "ad": "gate/__init__.py",
@@ -97,8 +97,8 @@
     },
     {
       "ad": "kilavuz.html",
-      "boyut": 11111,
-      "ozet": "0345483ee72a55ae3c36b374d33a78f3391d3c3e9997ed063555621a6a780e38"
+      "boyut": 11845,
+      "ozet": "763f86b0510b6c42b07b34d12ba6016b26f66f075594fe6c9908a42deb17aea5"
     },
     {
       "ad": "simge.ico",
@@ -106,5 +106,5 @@
       "ozet": "ac57c78a9152565f650f1c264daa2ea283279d08bf4da1b500944362c9af7508"
     }
   ],
-  "imza": "AHM+hzG8aMsoPAooBv1EBcvpS6u1HQ/zVVw/q77ScbjEtcu98zCe31UCyHcrzWCvHOBT3iGhg8Fk4KQHTZIFCw=="
+  "imza": "NORob/YiJbZe+pGpTuchG2wOzwNPOqHs73Skl2rYb5qOdyHTTdnlRp59YcCRcQ0xLTmVVQmA6p8LLQyHL1F3BQ=="
 }
